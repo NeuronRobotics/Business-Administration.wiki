@@ -1,0 +1,1 @@
+I am a home hacker with enough money to buy a DyIO with no understanding of what it is. I need to know how awesome it is. 
