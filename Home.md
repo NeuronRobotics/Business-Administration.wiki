@@ -1,1 +1,1 @@
-Welcome to the Business-Administration wiki!
+This is where we will keep the user stories that we will be satisfying as Neuron Robotics Cooperative. Each story should be a wiki page, and each story should be ratified by a board meeting before new projects are generated to satisfy them. 
